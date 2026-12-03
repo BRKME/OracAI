@@ -996,7 +996,7 @@ def _should_send_report(monitor_data: dict) -> tuple:
     """Решить, отправлять ли отчёт. Возвращает (should_send, reason).
 
     Правила:
-    - ВСЕГДА шлём, если позиция вышла из диапазона больше чем на 0.1%
+    - ВСЕГДА шлём, если позиция вышла из диапазона больше чем на 0.5%
     - Иначе — ровно один утренний и один вечерний отчёт в сутки
     - FORCE_SEND (ручной запуск) шлёт всегда
 
@@ -1020,7 +1020,7 @@ def _should_send_report(monitor_data: dict) -> tuple:
         return True, "manual/force"
 
     # Позиция вне диапазона — шлём немедленно, независимо от времени
-    OUT_OF_RANGE_THRESHOLD_PCT = 0.1
+    OUT_OF_RANGE_THRESHOLD_PCT = 0.5
     for p in monitor_data.get("positions", []):
         if not p.get("in_range", True):
             if p.get("current_tick", 0) < p.get("tick_lower", 0):
