@@ -993,33 +993,21 @@ SEND_STATE_FILE = "state/lp_send_state.json"
 
 
 def _should_send_report(monitor_data: dict) -> tuple:
-    """Решить, отправлять ли отчёт. Возвращает (should_send, reason).
+    """Решить, отправлять ли Telegram-отчёт.
 
     Правила:
-    - ВСЕГДА шлём, если позиция вышла из диапазона больше чем на 0.5%
-    - Иначе — ровно один утренний и один вечерний отчёт в сутки
-    - FORCE_SEND (ручной запуск) шлёт всегда
-
-    ПОЧЕМУ НЕ ОКНО ПО ЧАСУ (было до 28.08.2026):
-    Прежняя версия слала, если час МСК попадал в 7:00 или 19:00 ±1ч, и
-    полагалась на то, что двухчасовой cron даст прогон внутри окна.
-    GitHub Actions этого не гарантирует: по факту прогоны опаздывают на
-    20-95 минут, а слоты пропускаются пачками — 27.08 между 04:01 и 15:32
-    UTC не было ни одного запуска, пять слотов подряд. 28.08 единственный
-    утренний прогон случился в 04:09 МСК, окно 7:00±1 не поймал никто, и
-    утреннее сообщение не пришло вовсе.
-
-    Теперь окна широкие, а факт отправки фиксируется в state: первый же
-    прогон после 6:00 МСК, если сегодня утренний отчёт ещё не уходил,
-    отправляет его. Пропуск слотов и джиттер cron больше не мешают.
+    - FORCE_SEND=true — отправить полный отчёт вручную.
+    - Аварийное уведомление — если позиция вышла за Range более чем на 0.5%.
+    - Во всех остальных случаях регулярные информационные отчёты отключены.
+    
+    Мониторинг, сбор данных и обновление истории продолжаются при каждом запуске.
     """
     import os
-    from datetime import datetime as _dt, timedelta as _td, timezone as _tz
 
     if os.getenv("FORCE_SEND", "").lower() in ("1", "true", "yes"):
         return True, "manual/force"
 
-    # Позиция вне диапазона — шлём немедленно, независимо от времени
+    # Аварийное уведомление — независимо от расписания
     OUT_OF_RANGE_THRESHOLD_PCT = 0.5
     for p in monitor_data.get("positions", []):
         if not p.get("in_range", True):
@@ -1030,43 +1018,8 @@ def _should_send_report(monitor_data: dict) -> tuple:
             if dist > OUT_OF_RANGE_THRESHOLD_PCT:
                 return True, f"out-of-range alert ({dist:.2f}%)"
 
-    msk_now = _dt.now(_tz.utc) + _td(hours=3)
-    today = msk_now.strftime("%Y-%m-%d")
-
-    state = {}
-    try:
-        if os.path.exists(SEND_STATE_FILE):
-            with open(SEND_STATE_FILE) as f:
-                state = json.load(f)
-    except Exception as e:
-        logger.warning(f"Не читается {SEND_STATE_FILE}: {e}")
-
-    # ── ВРЕМЕННЫЕ ОКНА — ТОЛЬКО СТРАХОВКА ────────────────────────────
-    # Точное время доставки обеспечивает внешний планировщик на VPS: он
-    # дёргает workflow_dispatch, а dispatch-прогоны GitHub запускает за
-    # секунды (в отличие от scheduled, где замерены задержки 2-114 мин и
-    # разрывы до 13.4ч). Диспатч приходит с FORCE_SEND=true и выходит
-    # выше по функции.
-    #
-    # Пороги ниже сдвинуты ПОЗЖЕ целевого времени намеренно: если оставить
-    # окно с 6:00, двухчасовой мониторинговый прогон в 06:10 успел бы
-    # отправить утренний отчёт РАНЬШЕ точного диспатча в 7:00, и точность
-    # бы потерялась. Теперь расписание вмешивается, только если к 9:30
-    # отчёта всё ещё нет — то есть VPS не достучался.
-    FALLBACK_MORNING_HOUR = 9   # 09:30 МСК
-    FALLBACK_EVENING_HOUR = 20  # 20:30 МСК
-
-    if (msk_now.hour > FALLBACK_MORNING_HOUR
-            or (msk_now.hour == FALLBACK_MORNING_HOUR and msk_now.minute >= 30)) \
-            and msk_now.hour < 18 and state.get("last_morning_sent") != today:
-        return True, f"утро, страховка расписанием ({msk_now.strftime('%H:%M')} МСК)"
-
-    if (msk_now.hour > FALLBACK_EVENING_HOUR
-            or (msk_now.hour == FALLBACK_EVENING_HOUR and msk_now.minute >= 30)) \
-            and state.get("last_evening_sent") != today:
-        return True, f"вечер, страховка расписанием ({msk_now.strftime('%H:%M')} МСК)"
-
-    return False, f"уже отправлено или ждём диспатч ({msk_now.strftime('%H:%M')} МСК)"
+    # Регулярные утренние и вечерние отчёты отключены.
+    return False, "regular informational reports disabled"
 
 
 def _mark_report_sent() -> None:
