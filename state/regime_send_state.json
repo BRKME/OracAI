@@ -1,6 +1,6 @@
 {
-  "last_sent": "2026-12-03",
-  "last_sent_at": "2026-12-03T04:40:55.451076+00:00",
-  "target_pos": 1.0,
-  "risk_state": "TAIL"
+  "last_sent": "2026-12-04",
+  "last_sent_at": "2026-12-04T04:40:47.874077+00:00",
+  "target_pos": 0.2,
+  "risk_state": "CRISIS"
 }
