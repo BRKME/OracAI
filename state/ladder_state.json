@@ -1,14 +1,15 @@
 {
- "prev_zone": "NEUTRAL",
+ "prev_zone": "ACCUMULATION",
  "ladder": {
   "bought_zones": [
-   "NEUTRAL"
+   "NEUTRAL",
+   "ACCUMULATION"
   ],
   "sold_zones": [],
   "re_risk_fired": true,
   "trend_break_fired": false,
-  "spent": 1.0
+  "spent": 1.3
  },
- "below_trend_days": 21,
- "updated": "2026-12-04"
+ "below_trend_days": 22,
+ "updated": "2026-12-05"
 }
