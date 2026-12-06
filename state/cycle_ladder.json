@@ -2,7 +2,7 @@
  "policy_version": "ladder-v1.0",
  "zone": "ACCUMULATION",
  "drawdown_call": "CAPITULATION_VALUE_ZONE",
- "mvrv": 0.868,
+ "mvrv": 0.827,
  "dca_multiplier": 2.0,
  "fixation_fraction": 0.0,
  "re_risk": false,
@@ -10,12 +10,12 @@
  "rationale": "Зона ACCUMULATION: недельный DCA ×2 по лестнице, без фиксаций",
  "signal": {
   "policy_version": "ladder-v1.2",
-  "action": "BUY",
-  "fraction_of_capital": 0.3,
+  "action": "HOLD",
+  "fraction_of_capital": 0.0,
   "fraction_of_stack": 0.0,
-  "trigger": "entered_ACCUMULATION",
-  "rationale": "Вход в зону ACCUMULATION — покупка на 30% капитала"
+  "trigger": "no_event",
+  "rationale": "Зона ACCUMULATION без события — держим план, не импровизируем"
  },
- "date_utc": "2026-12-05",
- "price": 44288.9
+ "date_utc": "2026-12-06",
+ "price": 44259.6
 }
