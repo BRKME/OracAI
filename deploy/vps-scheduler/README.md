@@ -22,21 +22,17 @@ GitHub стартует их за секунды. Поэтому время за
 
 | юнит | время (МСК) | что запускает |
 |---|---|---|
-| `oracai-lp-morning.timer` | 07:00 | `lp_system.yml` |
-| `oracai-lp-evening.timer` | 19:00 | `lp_system.yml` |
 | `oracai-dispatch@regime_check.timer` | 07:40 | `regime_check.yml` |
 | `oracai-lp-monitor.timer` | ежечасно в :30, 07:30–23:30 | `lp_system.yml` |
 
-`oracai-lp-monitor` ловит выход позиции из диапазона. Прогон молчит, если все
-позиции в диапазоне — гейт шлёт только по алерту. Плановые отчёты в 07:00 и
-19:00 не задваиваются: их защищает отметка в `state/lp_send_state.json`.
-Ночью не запускается: в 03:00 с выпавшей позицией всё равно ничего не
-сделать, а утренний отчёт в 07:00 покажет картину.
+**Плановые ежедневные LP-отчёты отключены.** Утренний и вечерний таймеры
+(`oracai-lp-morning.timer`, `oracai-lp-evening.timer`) больше не должны быть
+включены на VPS и не устанавливаются инструкцией ниже.
 
-Время :30 выбрано не случайно — на :00 этот таймер совпал бы с утренним и
-вечерним, а они дёргают тот же сервис. `dispatch.sh` отрабатывает меньше
-секунды, systemd не успел бы слить задания, ушло бы два диспатча, и пришёл
-бы дубль отчёта.
+`oracai-lp-monitor` продолжает проверять позиции каждый час. Он молчит,
+если позиции в диапазоне, и отправляет сообщение только при выходе позиции
+за диапазон более чем на 0,5%. Мониторинг работает с 07:30 до 23:30 МСК;
+ночью не запускается.
 
 `Persistent=true` — если VPS был выключен в момент срабатывания, задание
 выполнится сразу после загрузки.
@@ -61,45 +57,40 @@ sudo chmod 600 /etc/oracai-dispatch.env
 
 # 3. Юниты
 sudo cp oracai-dispatch@.service /etc/systemd/system/
-sudo cp oracai-*.timer          /etc/systemd/system/
+sudo cp oracai-dispatch-force@.service /etc/systemd/system/  # только для ручного force, не для таймеров
+sudo cp oracai-dispatch@regime_check.timer /etc/systemd/system/
+sudo cp oracai-lp-monitor.timer /etc/systemd/system/
 sudo systemctl daemon-reload
 
-# 4. Включаем
-sudo systemctl enable --now oracai-lp-morning.timer \
-                            oracai-lp-evening.timer \
-                            oracai-lp-monitor.timer \
-                            oracai-dispatch@regime_check.timer
+# 4. Убираем ежедневные отчёты и оставляем только мониторинг
+sudo systemctl disable --now oracai-lp-morning.timer oracai-lp-evening.timer
+sudo systemctl enable --now oracai-lp-monitor.timer oracai-dispatch@regime_check.timer
 ```
 
 ## Проверка
 
 ```bash
-# Разовый запуск прямо сейчас — в Telegram должен прийти LP-отчёт
-sudo /opt/oracai-dispatch/dispatch.sh lp_system.yml
-
-# Когда сработают таймеры
+# Проверить состояние таймеров
 systemctl list-timers 'oracai-*'
+
+# Проверить логи почасового мониторинга
+journalctl -u 'oracai-dispatch@lp_system.service' -n 50 --no-pager
 
 # Логи
 journalctl -u 'oracai-dispatch@*' -n 50 --no-pager
 ```
 
-`list-timers` должен показывать NEXT в 07:00 / 19:00 / 07:40 по московскому
-времени независимо от того, в какой зоне живёт сам сервер — зона зашита в
-`OnCalendar`.
+`list-timers` должен показывать почасовые проверки LP с 07:30 до 23:30
+МСК и проверку режима рынка в 07:40 МСК.
 
 ## Страховка
 
-В GitHub остались четыре разреженных слота (09:40, 12:40, 20:40, 23:40 МСК)
-— чисто на случай, если VPS лёг: без них при мёртвом сервере не запустится
-вообще ничего. Они стоят позже порогов страховки в `_should_send_report`
-(утро 9:30, вечер 20:30 МСК), поэтому точный диспатч всегда успевает первым,
-а при живом VPS эти прогоны молчат.
+Четыре запасных GitHub cron-слота оставлены как страховка при недоступности
+VPS. Они запускают тот же гейт в `lp_system.py`: если позиция вышла за
+порог 0,5%, будет отправлен алерт; регулярные отчёты не рассылаются.
 
-То есть отчёт придёт в любом случае, просто позже.
-
-Так что смещение времени доставки на полтора часа позже обычного — сигнал,
-что таймер на VPS не отработал. Смотреть `journalctl` по юниту.
+Эти запасные проверки не заменяют мониторинг VPS, но дают дополнительный
+шанс обнаружить выход позиции из диапазона при отказе внешнего планировщика.
 
 ## Обслуживание
 
