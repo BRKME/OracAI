@@ -1,11 +1,10 @@
 [Unit]
-Description=OracAI LP report — 19:00 MSK
+Description=OracAI LP evening report — DISABLED
 
 [Timer]
 OnCalendar=*-*-* 19:00:00 Europe/Moscow
 Persistent=true
 AccuracySec=1s
-Unit=oracai-dispatch-force@lp_system.service
+Unit=oracai-dispatch-force@lp_system.service # disabled: regular reports removed
 
-[Install]
-WantedBy=timers.target
+## Disabled: do not enable this timer
