@@ -1,5 +1,5 @@
 [Unit]
-Description=OracAI LP out-of-range monitor — hourly at :30, 07:30-23:30 MSK
+Description=OracAI LP out-of-range monitor — hourly at :30, 07:30-23:30 MSK; alert-only, no scheduled reports
 
 [Timer]
 # Ежечасно в :30 с 07:30 до 23:30 МСК. Ночью не будим: в 03:00 с выходом
