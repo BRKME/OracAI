@@ -1004,10 +1004,7 @@ def _should_send_report(monitor_data: dict) -> tuple:
     """
     import os
 
-    if os.getenv("FORCE_SEND", "").lower() in ("1", "true", "yes"):
-        return True, "manual/force"
-
-    # Аварийное уведомление — независимо от расписания
+    # Сначала проверяем аварийный порог: он важнее планового статусного сообщения.
     OUT_OF_RANGE_THRESHOLD_PCT = 0.5
     for p in monitor_data.get("positions", []):
         if not p.get("in_range", True):
@@ -1018,7 +1015,11 @@ def _should_send_report(monitor_data: dict) -> tuple:
             if dist > OUT_OF_RANGE_THRESHOLD_PCT:
                 return True, f"out-of-range alert ({dist:.2f}%)"
 
-    # Регулярные утренние и вечерние отчёты отключены.
+    # FORCE_SEND используется утренним и вечерним расписанием как heartbeat,
+    # а не как разрешение на отправку финансового отчёта.
+    if os.getenv("FORCE_SEND", "").lower() in ("1", "true", "yes"):
+        return True, "status"
+
     return False, "regular informational reports disabled"
 
 
@@ -1124,6 +1125,37 @@ def main():
         logger.info("\nDone!")
         return 0
     
+    if reason == "status":
+        count = int(monitor_data.get("count", 0) or 0)
+        in_range = int(monitor_data.get("in_range", 0) or 0)
+        failed_wallets = monitor_data.get("failed_wallets", [])
+
+        if failed_wallets:
+            status = (
+                "⚠️ OracAI LP Monitor\n\n"
+                "Система запущена, но проверка выполнена не полностью.\n"
+                f"В диапазоне: {in_range}/{count}.\n"
+                f"Не загружены: {', '.join(failed_wallets)}."
+            )
+        elif count > 0 and in_range == count:
+            status = (
+                "🟢 OracAI LP Monitor\n\n"
+                "Система работает штатно.\n"
+                f"Все LP-позиции в диапазоне: {in_range}/{count}."
+            )
+        else:
+            status = (
+                "🟡 OracAI LP Monitor\n\n"
+                "Проверка завершена.\n"
+                f"В диапазоне: {in_range}/{count}; вне диапазона: {max(0, count - in_range)}."
+            )
+
+        logger.info("📤 Sending status heartbeat")
+        send_telegram_message(status)
+        _mark_report_sent()
+        logger.info("\nDone!")
+        return 0
+
     logger.info(f"\n📤 Отчёт будет отправлен ({reason}) — продолжаем")
     
     # DeFi hack check
