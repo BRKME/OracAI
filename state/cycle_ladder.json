@@ -2,7 +2,7 @@
  "policy_version": "ladder-v1.0",
  "zone": "ACCUMULATION",
  "drawdown_call": "CAPITULATION_VALUE_ZONE",
- "mvrv": 0.923,
+ "mvrv": 0.92,
  "dca_multiplier": 2.0,
  "fixation_fraction": 0.0,
  "re_risk": false,
@@ -16,6 +16,6 @@
   "trigger": "no_event",
   "rationale": "Зона ACCUMULATION без события — держим план, не импровизируем"
  },
- "date_utc": "2026-12-08",
- "price": 47824.1
+ "date_utc": "2026-12-09",
+ "price": 49624.0
 }
