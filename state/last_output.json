@@ -1,6 +1,6 @@
 {
   "risk": {
-    "risk_level": -0.5969,
+    "risk_level": -0.5968,
     "risk_state": "RISK_OFF",
     "strength": "strong",
     "risk_exposure_cap": 0.35,
@@ -12,35 +12,35 @@
   "regime": "BEAR",
   "probabilities": {
     "BULL": 0.0209,
-    "BEAR": 0.6135,
+    "BEAR": 0.6134,
     "RANGE": 0.0195,
-    "TRANSITION": 0.3462
+    "TRANSITION": 0.3463
   },
   "confidence": {
-    "base": 0.401,
-    "quality_adjusted": 0.1973,
+    "base": 0.4006,
+    "quality_adjusted": 0.197,
     "churn_penalty": 0.9,
     "switches_30d": 3
   },
   "buckets": {
-    "Momentum": -0.6375,
+    "Momentum": -0.6362,
     "Stability": -1.0,
     "Rotation": 0.7789,
-    "Sentiment": -0.8624,
+    "Sentiment": -0.8687,
     "Macro": -1.0
   },
   "bucket_details": {
     "momentum": {
-      "roc_blend_z": -0.7239274630861339,
+      "roc_blend_z": -0.7269533151797293,
       "trend_strength_z": -0.21540175087597055,
       "alignment": -1.0,
-      "dtmc_z": -0.3550209380185096,
-      "absolute_momentum": -0.8153060614041514
+      "dtmc_z": -0.34038115146114134,
+      "absolute_momentum": -0.8157988080882368
     },
     "stability": {
-      "neg_vol_z": -1.5326583000792775,
-      "liquidity_z": -0.573500635949211,
-      "depth_z": -1.097413396670878
+      "neg_vol_z": -1.5341722016643473,
+      "liquidity_z": -0.5656169748001162,
+      "depth_z": -1.0936344737638277
     },
     "rotation": {
       "velocity_z": 0.1795049855296128,
@@ -49,11 +49,11 @@
     "sentiment": {
       "fg_score": -1.0,
       "funding_score": -1.0,
-      "oi_score": -0.44965887212372874,
+      "oi_score": -0.47483051350232197,
       "fg_raw": 5
     },
     "macro": {
-      "dollar_signal": -1.76796731096227,
+      "dollar_signal": -1.769334868626361,
       "rate_signal": 1.0394086546567505,
       "yc_z": -1.9316648281174584,
       "m2_z": -1.8863861390778593
@@ -61,7 +61,7 @@
   },
   "cross_asset": {
     "corr_BTC_SPX": -0.231,
-    "corr_BTC_Gold": -0.152,
+    "corr_BTC_Gold": -0.153,
     "macro_weight_boost": 1.0
   },
   "bucket_health": {
@@ -135,27 +135,27 @@
     "regime_start_date": "2026-12-13",
     "temperature": 1.2,
     "smoothing_alpha": 0.5,
-    "vol_z": 1.5327,
+    "vol_z": 1.5342,
     "data_completeness": 1.0,
     "failed_sources": [],
-    "timestamp": "2026-12-15T04:40:47.538367",
-    "btc_price": 44788.83984375,
+    "timestamp": "2026-12-15T04:44:54.078884",
+    "btc_price": 44770.2109375,
     "eth_price": null,
-    "returns_30d": -0.3142,
-    "returns_7d": -0.0552,
-    "drawdown_from_high_90d": -48.28,
-    "drawdown_from_ath": -64.09,
+    "returns_30d": -0.3144,
+    "returns_7d": -0.0555,
+    "drawdown_from_high_90d": -48.3,
+    "drawdown_from_ath": -64.1,
     "mvrv": 0.8989,
-    "sma200_ratio": 0.6439,
+    "sma200_ratio": 0.6436,
     "days_above_sma200": 0,
     "rsi": {
-      "rsi_1d": 28.73,
-      "rsi_2h": 18.94,
-      "rsi_1d_7": 43.92,
+      "rsi_1d": 28.69,
+      "rsi_2h": 18.74,
+      "rsi_1d_7": 43.78,
       "source": "none"
     },
     "regime_switches_14d": 4,
-    "score_line": "\u0421\u0447\u0451\u0442 \u0441 21.04: \u0441\u0442\u0440\u0430\u0442\u0435\u0433\u0438\u044f \u221231.2% \u00b7 \u0434\u0435\u0440\u0436\u0430\u0442\u044c \u221237.2%",
+    "score_line": "\u0421\u0447\u0451\u0442 \u0441 21.04: \u0441\u0442\u0440\u0430\u0442\u0435\u0433\u0438\u044f \u221235.4% \u00b7 \u0434\u0435\u0440\u0436\u0430\u0442\u044c \u221241.0%",
     "prev_sent_target": 1.0,
     "prev_crisis": false,
     "target_pos": 1.0,
@@ -166,9 +166,9 @@
     "lp_regime": "MEAN_REVERT",
     "risk_lp": 0.33,
     "risk_quadrant": "Q2",
-    "fee_variance_ratio": 1.73,
+    "fee_variance_ratio": 1.74,
     "uncertainty_value": 0.77,
-    "trend_persistence": 0.355,
+    "trend_persistence": 0.354,
     "vol_structure": "RANGE_DOMINANT",
     "max_exposure": 0.4,
     "effective_exposure": 0.1,
@@ -187,7 +187,7 @@
     "btc": {
       "action": "STRONG_SELL",
       "size_pct": -0.3,
-      "confidence": 0.1973,
+      "confidence": 0.197,
       "stance": "RISK_OFF",
       "blocked_by": null,
       "reasoning": [
@@ -198,7 +198,7 @@
     "eth": {
       "action": "STRONG_SELL",
       "size_pct": -0.5,
-      "confidence": 0.1973,
+      "confidence": 0.197,
       "stance": "RISK_OFF",
       "blocked_by": null,
       "reasoning": [
@@ -216,15 +216,15 @@
   "cycle": {
     "phase": "ACCUMULATION",
     "phase_confidence": 0.8,
-    "cycle_position": 14.6,
+    "cycle_position": 14.7,
     "bottom_proximity": 0.84,
     "top_proximity": 0.0,
     "bottom_top_signal": "LOCAL_BOTTOM",
     "signal_strength": 0.756,
     "action": "STRONG_BUY",
     "action_confidence": 0.6804,
-    "rsi_d1": 26.25,
-    "vs_200ma_pct": -0.3551,
-    "vs_ath_pct": -0.538
+    "rsi_d1": 26.31,
+    "vs_200ma_pct": -0.3542,
+    "vs_ath_pct": -0.5373
   }
 }
