@@ -1,9 +1,9 @@
 {
-  "timestamp": "2026-12-23T15:34:39.946491+00:00",
+  "timestamp": "2026-12-23T16:04:34.512656+00:00",
   "summary": {
-    "timestamp": "2026-12-23T15:34:39.946491+00:00",
-    "regime": "BEAR",
-    "regime_penalty": 0.55,
+    "timestamp": "2026-12-23T16:04:34.512656+00:00",
+    "regime": "TRANSITION",
+    "regime_penalty": 0.35,
     "lp_score": null,
     "total_pools_scanned": 18715,
     "pools_after_filter": 26,
@@ -28,7 +28,7 @@
         "apy_total": 345.11417,
         "il_risk": 0.3,
         "il_risk_label": "Low",
-        "risk_adjusted_apy": 288.17033195,
+        "risk_adjusted_apy": 308.87718215,
         "efficiency": 3.78207447892912,
         "token0_type": "major",
         "token1_type": "stable"
@@ -49,7 +49,7 @@
         "apy_total": 317.29054,
         "il_risk": 0.5,
         "il_risk_label": "Medium",
-        "risk_adjusted_apy": 230.0356415,
+        "risk_adjusted_apy": 261.7646955,
         "efficiency": 1.0431473971381113,
         "token0_type": "major",
         "token1_type": "major"
@@ -70,7 +70,7 @@
         "apy_total": 205.91656,
         "il_risk": 0.5,
         "il_risk_label": "Medium",
-        "risk_adjusted_apy": 149.289506,
+        "risk_adjusted_apy": 169.881162,
         "efficiency": 2.256619743563013,
         "token0_type": "major",
         "token1_type": "major"
@@ -91,7 +91,7 @@
         "apy_total": 87.57291,
         "il_risk": 0.5,
         "il_risk_label": "Medium",
-        "risk_adjusted_apy": 63.490359749999996,
+        "risk_adjusted_apy": 72.24765074999999,
         "efficiency": 0.9597002814335588,
         "token0_type": "major",
         "token1_type": "major"
@@ -112,7 +112,7 @@
         "apy_total": 68.68421,
         "il_risk": 0.3,
         "il_risk_label": "Low",
-        "risk_adjusted_apy": 57.35131534999999,
+        "risk_adjusted_apy": 61.47236794999999,
         "efficiency": 5.018024806975775,
         "token0_type": "stable",
         "token1_type": "major"
@@ -133,7 +133,7 @@
         "apy_total": 65.49934,
         "il_risk": 0.3,
         "il_risk_label": "Low",
-        "risk_adjusted_apy": 54.6919489,
+        "risk_adjusted_apy": 58.621909300000006,
         "efficiency": 0.7178015800714165,
         "token0_type": "major",
         "token1_type": "stable"
@@ -154,7 +154,7 @@
         "apy_total": 58.54219,
         "il_risk": 0.5,
         "il_risk_label": "Medium",
-        "risk_adjusted_apy": 42.44308775,
+        "risk_adjusted_apy": 48.29730675,
         "efficiency": 4.277055399821081,
         "token0_type": "major",
         "token1_type": "major"
@@ -175,7 +175,7 @@
         "apy_total": 40.98179,
         "il_risk": 0.3,
         "il_risk_label": "Low",
-        "risk_adjusted_apy": 34.21979465,
+        "risk_adjusted_apy": 36.67870205,
         "efficiency": 2.9941024953541953,
         "token0_type": "stable",
         "token1_type": "major"
@@ -196,7 +196,7 @@
         "apy_total": 37.24117,
         "il_risk": 0.3,
         "il_risk_label": "Low",
-        "risk_adjusted_apy": 31.096376949999996,
+        "risk_adjusted_apy": 33.33084715,
         "efficiency": 2.720815810427199,
         "token0_type": "major",
         "token1_type": "stable"
@@ -217,7 +217,7 @@
         "apy_total": 35.41139,
         "il_risk": 0.3,
         "il_risk_label": "Low",
-        "risk_adjusted_apy": 29.568510649999997,
+        "risk_adjusted_apy": 31.69319405,
         "efficiency": 2.5871332074867825,
         "token0_type": "major",
         "token1_type": "stable"
@@ -240,7 +240,7 @@
         "apy_total": 345.11417,
         "il_risk": 0.3,
         "il_risk_label": "Low",
-        "risk_adjusted_apy": 288.17033195,
+        "risk_adjusted_apy": 308.87718215,
         "efficiency": 3.78207447892912,
         "token0_type": "major",
         "token1_type": "stable"
@@ -261,7 +261,7 @@
         "apy_total": 317.29054,
         "il_risk": 0.5,
         "il_risk_label": "Medium",
-        "risk_adjusted_apy": 230.0356415,
+        "risk_adjusted_apy": 261.7646955,
         "efficiency": 1.0431473971381113,
         "token0_type": "major",
         "token1_type": "major"
@@ -282,7 +282,7 @@
         "apy_total": 205.91656,
         "il_risk": 0.5,
         "il_risk_label": "Medium",
-        "risk_adjusted_apy": 149.289506,
+        "risk_adjusted_apy": 169.881162,
         "efficiency": 2.256619743563013,
         "token0_type": "major",
         "token1_type": "major"
@@ -303,7 +303,7 @@
         "apy_total": 87.57291,
         "il_risk": 0.5,
         "il_risk_label": "Medium",
-        "risk_adjusted_apy": 63.490359749999996,
+        "risk_adjusted_apy": 72.24765074999999,
         "efficiency": 0.9597002814335588,
         "token0_type": "major",
         "token1_type": "major"
@@ -324,7 +324,7 @@
         "apy_total": 68.68421,
         "il_risk": 0.3,
         "il_risk_label": "Low",
-        "risk_adjusted_apy": 57.35131534999999,
+        "risk_adjusted_apy": 61.47236794999999,
         "efficiency": 5.018024806975775,
         "token0_type": "stable",
         "token1_type": "major"
@@ -345,7 +345,7 @@
         "apy_total": 65.49934,
         "il_risk": 0.3,
         "il_risk_label": "Low",
-        "risk_adjusted_apy": 54.6919489,
+        "risk_adjusted_apy": 58.621909300000006,
         "efficiency": 0.7178015800714165,
         "token0_type": "major",
         "token1_type": "stable"
@@ -366,7 +366,7 @@
         "apy_total": 58.54219,
         "il_risk": 0.5,
         "il_risk_label": "Medium",
-        "risk_adjusted_apy": 42.44308775,
+        "risk_adjusted_apy": 48.29730675,
         "efficiency": 4.277055399821081,
         "token0_type": "major",
         "token1_type": "major"
@@ -387,7 +387,7 @@
         "apy_total": 40.98179,
         "il_risk": 0.3,
         "il_risk_label": "Low",
-        "risk_adjusted_apy": 34.21979465,
+        "risk_adjusted_apy": 36.67870205,
         "efficiency": 2.9941024953541953,
         "token0_type": "stable",
         "token1_type": "major"
@@ -408,7 +408,7 @@
         "apy_total": 37.24117,
         "il_risk": 0.3,
         "il_risk_label": "Low",
-        "risk_adjusted_apy": 31.096376949999996,
+        "risk_adjusted_apy": 33.33084715,
         "efficiency": 2.720815810427199,
         "token0_type": "major",
         "token1_type": "stable"
@@ -429,7 +429,7 @@
         "apy_total": 35.41139,
         "il_risk": 0.3,
         "il_risk_label": "Low",
-        "risk_adjusted_apy": 29.568510649999997,
+        "risk_adjusted_apy": 31.69319405,
         "efficiency": 2.5871332074867825,
         "token0_type": "major",
         "token1_type": "stable"
@@ -452,7 +452,7 @@
         "apy_total": 17.78924,
         "il_risk": 0.3,
         "il_risk_label": "Low",
-        "risk_adjusted_apy": 14.8540154,
+        "risk_adjusted_apy": 15.921369799999999,
         "efficiency": 1.299670164707083,
         "token0_type": "major",
         "token1_type": "stable"
@@ -473,7 +473,7 @@
         "apy_total": 19.97756,
         "il_risk": 0.5,
         "il_risk_label": "Medium",
-        "risk_adjusted_apy": 14.483731,
+        "risk_adjusted_apy": 16.481486999999998,
         "efficiency": 1.4595477537247226,
         "token0_type": "major",
         "token1_type": "major"
@@ -494,7 +494,7 @@
         "apy_total": 58.54219,
         "il_risk": 0.5,
         "il_risk_label": "Medium",
-        "risk_adjusted_apy": 42.44308775,
+        "risk_adjusted_apy": 48.29730675,
         "efficiency": 4.277055399821081,
         "token0_type": "major",
         "token1_type": "major"
@@ -515,7 +515,7 @@
         "apy_total": 35.41139,
         "il_risk": 0.3,
         "il_risk_label": "Low",
-        "risk_adjusted_apy": 29.568510649999997,
+        "risk_adjusted_apy": 31.69319405,
         "efficiency": 2.5871332074867825,
         "token0_type": "major",
         "token1_type": "stable"
@@ -536,7 +536,7 @@
         "apy_total": 6.92528,
         "il_risk": 0.3,
         "il_risk_label": "Low",
-        "risk_adjusted_apy": 5.782608799999999,
+        "risk_adjusted_apy": 6.1981256,
         "efficiency": 0.5059567177179592,
         "token0_type": "major",
         "token1_type": "stable"
@@ -557,7 +557,7 @@
         "apy_total": 16.03977,
         "il_risk": 0.3,
         "il_risk_label": "Low",
-        "risk_adjusted_apy": 13.39320795,
+        "risk_adjusted_apy": 14.355594150000002,
         "efficiency": 0.17577833140212085,
         "token0_type": "major",
         "token1_type": "stable"
@@ -578,7 +578,7 @@
         "apy_total": 68.68421,
         "il_risk": 0.3,
         "il_risk_label": "Low",
-        "risk_adjusted_apy": 57.35131534999999,
+        "risk_adjusted_apy": 61.47236794999999,
         "efficiency": 5.018024806975775,
         "token0_type": "stable",
         "token1_type": "major"
@@ -599,7 +599,7 @@
         "apy_total": 37.24117,
         "il_risk": 0.3,
         "il_risk_label": "Low",
-        "risk_adjusted_apy": 31.096376949999996,
+        "risk_adjusted_apy": 33.33084715,
         "efficiency": 2.720815810427199,
         "token0_type": "major",
         "token1_type": "stable"
@@ -620,7 +620,7 @@
         "apy_total": 12.51051,
         "il_risk": 0.5,
         "il_risk_label": "Medium",
-        "risk_adjusted_apy": 9.07011975,
+        "risk_adjusted_apy": 10.32117075,
         "efficiency": 0.914010156207647,
         "token0_type": "major",
         "token1_type": "major"
@@ -641,7 +641,7 @@
         "apy_total": 205.91656,
         "il_risk": 0.5,
         "il_risk_label": "Medium",
-        "risk_adjusted_apy": 149.289506,
+        "risk_adjusted_apy": 169.881162,
         "efficiency": 2.256619743563013,
         "token0_type": "major",
         "token1_type": "major"
@@ -665,7 +665,7 @@
       "apy_total": 17.78924,
       "il_risk": 0.3,
       "il_risk_label": "Low",
-      "risk_adjusted_apy": 14.8540154,
+      "risk_adjusted_apy": 15.921369799999999,
       "efficiency": 1.299670164707083,
       "token0_type": "major",
       "token1_type": "stable"
@@ -686,7 +686,7 @@
       "apy_total": 19.97756,
       "il_risk": 0.5,
       "il_risk_label": "Medium",
-      "risk_adjusted_apy": 14.483731,
+      "risk_adjusted_apy": 16.481486999999998,
       "efficiency": 1.4595477537247226,
       "token0_type": "major",
       "token1_type": "major"
@@ -707,7 +707,7 @@
       "apy_total": 58.54219,
       "il_risk": 0.5,
       "il_risk_label": "Medium",
-      "risk_adjusted_apy": 42.44308775,
+      "risk_adjusted_apy": 48.29730675,
       "efficiency": 4.277055399821081,
       "token0_type": "major",
       "token1_type": "major"
@@ -728,7 +728,7 @@
       "apy_total": 35.41139,
       "il_risk": 0.3,
       "il_risk_label": "Low",
-      "risk_adjusted_apy": 29.568510649999997,
+      "risk_adjusted_apy": 31.69319405,
       "efficiency": 2.5871332074867825,
       "token0_type": "major",
       "token1_type": "stable"
@@ -749,7 +749,7 @@
       "apy_total": 6.92528,
       "il_risk": 0.3,
       "il_risk_label": "Low",
-      "risk_adjusted_apy": 5.782608799999999,
+      "risk_adjusted_apy": 6.1981256,
       "efficiency": 0.5059567177179592,
       "token0_type": "major",
       "token1_type": "stable"
@@ -770,7 +770,7 @@
       "apy_total": 16.03977,
       "il_risk": 0.3,
       "il_risk_label": "Low",
-      "risk_adjusted_apy": 13.39320795,
+      "risk_adjusted_apy": 14.355594150000002,
       "efficiency": 0.17577833140212085,
       "token0_type": "major",
       "token1_type": "stable"
@@ -791,7 +791,7 @@
       "apy_total": 68.68421,
       "il_risk": 0.3,
       "il_risk_label": "Low",
-      "risk_adjusted_apy": 57.35131534999999,
+      "risk_adjusted_apy": 61.47236794999999,
       "efficiency": 5.018024806975775,
       "token0_type": "stable",
       "token1_type": "major"
@@ -812,7 +812,7 @@
       "apy_total": 37.24117,
       "il_risk": 0.3,
       "il_risk_label": "Low",
-      "risk_adjusted_apy": 31.096376949999996,
+      "risk_adjusted_apy": 33.33084715,
       "efficiency": 2.720815810427199,
       "token0_type": "major",
       "token1_type": "stable"
@@ -833,7 +833,7 @@
       "apy_total": 12.51051,
       "il_risk": 0.5,
       "il_risk_label": "Medium",
-      "risk_adjusted_apy": 9.07011975,
+      "risk_adjusted_apy": 10.32117075,
       "efficiency": 0.914010156207647,
       "token0_type": "major",
       "token1_type": "major"
@@ -854,7 +854,7 @@
       "apy_total": 205.91656,
       "il_risk": 0.5,
       "il_risk_label": "Medium",
-      "risk_adjusted_apy": 149.289506,
+      "risk_adjusted_apy": 169.881162,
       "efficiency": 2.256619743563013,
       "token0_type": "major",
       "token1_type": "major"
@@ -875,7 +875,7 @@
       "apy_total": 9.88153,
       "il_risk": 0.5,
       "il_risk_label": "Medium",
-      "risk_adjusted_apy": 7.164109249999999,
+      "risk_adjusted_apy": 8.15226225,
       "efficiency": 0.7219379748934202,
       "token0_type": "major",
       "token1_type": "major"
@@ -896,7 +896,7 @@
       "apy_total": 345.11417,
       "il_risk": 0.3,
       "il_risk_label": "Low",
-      "risk_adjusted_apy": 288.17033195,
+      "risk_adjusted_apy": 308.87718215,
       "efficiency": 3.78207447892912,
       "token0_type": "major",
       "token1_type": "stable"
@@ -917,7 +917,7 @@
       "apy_total": 24.16041,
       "il_risk": 0.5,
       "il_risk_label": "Medium",
-      "risk_adjusted_apy": 17.516297249999997,
+      "risk_adjusted_apy": 19.932338249999997,
       "efficiency": 0.26477171483430006,
       "token0_type": "major",
       "token1_type": "major"
@@ -938,7 +938,7 @@
       "apy_total": 40.98179,
       "il_risk": 0.3,
       "il_risk_label": "Low",
-      "risk_adjusted_apy": 34.21979465,
+      "risk_adjusted_apy": 36.67870205,
       "efficiency": 2.9941024953541953,
       "token0_type": "stable",
       "token1_type": "major"
@@ -959,7 +959,7 @@
       "apy_total": 11.54876,
       "il_risk": 0.5,
       "il_risk_label": "Medium",
-      "risk_adjusted_apy": 8.372850999999999,
+      "risk_adjusted_apy": 9.527726999999999,
       "efficiency": 0.12656188538968008,
       "token0_type": "major",
       "token1_type": "major"
@@ -1001,7 +1001,7 @@
       "apy_total": 4.48141,
       "il_risk": 0.3,
       "il_risk_label": "Low",
-      "risk_adjusted_apy": 3.74197735,
+      "risk_adjusted_apy": 4.010861950000001,
       "efficiency": 0.3274087865485422,
       "token0_type": "major",
       "token1_type": "stable"
@@ -1022,7 +1022,7 @@
       "apy_total": 12.00495,
       "il_risk": 0.5,
       "il_risk_label": "Medium",
-      "risk_adjusted_apy": 8.70358875,
+      "risk_adjusted_apy": 9.904083749999998,
       "efficiency": 0.13156103188541712,
       "token0_type": "major",
       "token1_type": "major"
@@ -1043,7 +1043,7 @@
       "apy_total": 30.78544,
       "il_risk": 0.3,
       "il_risk_label": "Low",
-      "risk_adjusted_apy": 25.7058424,
+      "risk_adjusted_apy": 27.552968800000002,
       "efficiency": 11.245834894885444,
       "token0_type": "stable",
       "token1_type": "major"
@@ -1064,7 +1064,7 @@
       "apy_total": 16.36413,
       "il_risk": 0.5,
       "il_risk_label": "Medium",
-      "risk_adjusted_apy": 11.86399425,
+      "risk_adjusted_apy": 13.500407249999999,
       "efficiency": 0.17933275661483214,
       "token0_type": "major",
       "token1_type": "major"
@@ -1085,7 +1085,7 @@
       "apy_total": 65.49934,
       "il_risk": 0.3,
       "il_risk_label": "Low",
-      "risk_adjusted_apy": 54.6919489,
+      "risk_adjusted_apy": 58.621909300000006,
       "efficiency": 0.7178015800714165,
       "token0_type": "major",
       "token1_type": "stable"
@@ -1106,7 +1106,7 @@
       "apy_total": 29.55313,
       "il_risk": 0.5,
       "il_risk_label": "Medium",
-      "risk_adjusted_apy": 21.42601925,
+      "risk_adjusted_apy": 24.38133225,
       "efficiency": 0.3238699574071849,
       "token0_type": "major",
       "token1_type": "major"
@@ -1127,7 +1127,7 @@
       "apy_total": 17.3839,
       "il_risk": 0.5,
       "il_risk_label": "Medium",
-      "risk_adjusted_apy": 12.6033275,
+      "risk_adjusted_apy": 14.3417175,
       "efficiency": 1.270056597658627,
       "token0_type": "major",
       "token1_type": "major"
@@ -1148,7 +1148,7 @@
       "apy_total": 32.66673,
       "il_risk": 0.5,
       "il_risk_label": "Medium",
-      "risk_adjusted_apy": 23.68337925,
+      "risk_adjusted_apy": 26.95005225,
       "efficiency": 0.3579916349140297,
       "token0_type": "major",
       "token1_type": "major"
@@ -1169,7 +1169,7 @@
       "apy_total": 317.29054,
       "il_risk": 0.5,
       "il_risk_label": "Medium",
-      "risk_adjusted_apy": 230.0356415,
+      "risk_adjusted_apy": 261.7646955,
       "efficiency": 1.0431473971381113,
       "token0_type": "major",
       "token1_type": "major"
@@ -1190,7 +1190,7 @@
       "apy_total": 87.57291,
       "il_risk": 0.5,
       "il_risk_label": "Medium",
-      "risk_adjusted_apy": 63.490359749999996,
+      "risk_adjusted_apy": 72.24765074999999,
       "efficiency": 0.9597002814335588,
       "token0_type": "major",
       "token1_type": "major"
