@@ -1,6 +1,6 @@
 {
   "risk": {
-    "risk_level": -0.2732,
+    "risk_level": -0.2248,
     "risk_state": "RISK_NEUTRAL",
     "strength": "mild",
     "risk_exposure_cap": 0.7,
@@ -9,51 +9,51 @@
       "TRANSITION dominant"
     ]
   },
-  "regime": "TRANSITION",
+  "regime": "BEAR",
   "probabilities": {
-    "BULL": 0.1159,
-    "BEAR": 0.3119,
-    "RANGE": 0.0487,
-    "TRANSITION": 0.5234
+    "BULL": 0.1556,
+    "BEAR": 0.3082,
+    "RANGE": 0.0588,
+    "TRANSITION": 0.4774
   },
   "confidence": {
-    "base": 0.3172,
-    "quality_adjusted": 0.1572,
-    "churn_penalty": 0.8,
-    "switches_30d": 4
+    "base": 0.2538,
+    "quality_adjusted": 0.1835,
+    "churn_penalty": 0.9,
+    "switches_30d": 3
   },
   "buckets": {
-    "Momentum": 0.5443,
-    "Stability": -0.6498,
-    "Rotation": 0.6734,
-    "Sentiment": 0.1743,
-    "Macro": -0.9057
+    "Momentum": 0.5433,
+    "Stability": -0.5053,
+    "Rotation": 0.674,
+    "Sentiment": 0.0685,
+    "Macro": -0.9232
   },
   "bucket_details": {
     "momentum": {
-      "roc_blend_z": 0.8948935138758075,
-      "trend_strength_z": 2.9443621497019845,
+      "roc_blend_z": 0.8558362719293968,
+      "trend_strength_z": 2.924271772119425,
       "alignment": -1.0,
-      "dtmc_z": 1.7401789898987403,
-      "absolute_momentum": -0.8226942482059634
+      "dtmc_z": 1.5945953998901037,
+      "absolute_momentum": -0.8267611028525157
     },
     "stability": {
-      "neg_vol_z": -1.029986209904193,
-      "liquidity_z": -0.3111231634609185,
-      "depth_z": -0.5157080993247434
+      "neg_vol_z": -1.015427327307322,
+      "liquidity_z": -0.03460192068593205,
+      "depth_z": -0.3481701220487431
     },
     "rotation": {
-      "velocity_z": 1.4571286792735771,
-      "accel_z": 1.039415765458963
+      "velocity_z": 1.4530243133707075,
+      "accel_z": 1.0445050876499133
     },
     "sentiment": {
       "fg_score": -1.0,
       "funding_score": 1.0,
-      "oi_score": 0.4972596392479777,
-      "fg_raw": 13
+      "oi_score": 0.07419077090053022,
+      "fg_raw": 15
     },
     "macro": {
-      "dollar_signal": -1.1209826376471919,
+      "dollar_signal": -1.1791476978260742,
       "rate_signal": -0.4379305921468384,
       "yc_z": -0.9634495998847723,
       "m2_z": -1.0690410010724103
@@ -61,38 +61,38 @@
   },
   "cross_asset": {
     "corr_BTC_SPX": 0.136,
-    "corr_BTC_Gold": 0.155,
+    "corr_BTC_Gold": 0.146,
     "macro_weight_boost": 1.0
   },
   "bucket_health": {
     "effective_dimensionality": 4,
     "pairwise_correlations": {
-      "Momentum/Stability": -0.029,
-      "Momentum/Rotation": 0.185,
-      "Momentum/Sentiment": 0.593,
-      "Momentum/Macro": 0.234,
-      "Stability/Rotation": -0.285,
-      "Stability/Sentiment": 0.018,
-      "Stability/Macro": 0.145,
-      "Rotation/Sentiment": 0.048,
-      "Rotation/Macro": 0.072,
-      "Sentiment/Macro": 0.457
+      "Momentum/Stability": 0.03,
+      "Momentum/Rotation": 0.213,
+      "Momentum/Sentiment": 0.592,
+      "Momentum/Macro": 0.177,
+      "Stability/Rotation": -0.281,
+      "Stability/Sentiment": 0.062,
+      "Stability/Macro": 0.161,
+      "Rotation/Sentiment": 0.069,
+      "Rotation/Macro": 0.071,
+      "Sentiment/Macro": 0.427
     },
     "flags": []
   },
   "regime_dynamics": {
     "transition_matrix": {
       "from_BULL": {
-        "BULL": 0.946,
-        "BEAR": 0.054,
+        "BULL": 0.944,
+        "BEAR": 0.056,
         "RANGE": 0.0,
         "TRANSITION": 0.0
       },
       "from_BEAR": {
         "BULL": 0.012,
-        "BEAR": 0.952,
+        "BEAR": 0.965,
         "RANGE": 0.0,
-        "TRANSITION": 0.036
+        "TRANSITION": 0.024
       },
       "from_RANGE": {
         "BULL": 0.0,
@@ -107,17 +107,17 @@
         "TRANSITION": 0.966
       }
     },
-    "switches_30d": 4
+    "switches_30d": 3
   },
   "operational_hints": {
-    "strategy_class": "defensive",
-    "suggested_lp_mode": "reduce_or_exit",
+    "strategy_class": "capital_preservation",
+    "suggested_lp_mode": "stablecoin_only_or_exit",
     "rebalance_urgency": "high"
   },
   "exposure_cap": 0.5,
   "risk_flags": [
     "TRANSITION_STICKY: self-transition=0.97",
-    "CHURN_PENALTY_ACTIVE: 0.80"
+    "CHURN_PENALTY_ACTIVE: 0.90"
   ],
   "normalization": {
     "price_window": 30,
@@ -126,31 +126,31 @@
   },
   "metadata": {
     "model_version": "3.3",
-    "days_in_regime": 0,
-    "previous_regime": "BEAR",
-    "regime_start_date": "2026-12-24",
+    "days_in_regime": 12,
+    "previous_regime": "TRANSITION",
+    "regime_start_date": "2026-12-13",
     "temperature": 1.2,
     "smoothing_alpha": 0.3,
-    "vol_z": 1.03,
+    "vol_z": 1.0154,
     "data_completeness": 1.0,
     "failed_sources": [],
-    "timestamp": "2026-12-24T15:33:24.376135",
-    "btc_price": 49467.3984375,
+    "timestamp": "2026-12-25T04:40:43.882381",
+    "btc_price": 49296.51953125,
     "eth_price": null,
-    "returns_30d": -0.1807,
-    "returns_7d": 0.1049,
-    "drawdown_from_high_90d": -42.8,
-    "drawdown_from_ath": -60.34,
-    "mvrv": 0.9505,
-    "sma200_ratio": 0.722,
+    "returns_30d": -0.1835,
+    "returns_7d": 0.101,
+    "drawdown_from_high_90d": -43.0,
+    "drawdown_from_ath": -60.48,
+    "mvrv": 0.9953,
+    "sma200_ratio": 0.7195,
     "days_above_sma200": 0,
     "rsi": {
-      "rsi_1d": 56.22,
-      "rsi_2h": 81.25,
-      "rsi_1d_7": 73.62,
+      "rsi_1d": 57.38,
+      "rsi_2h": 71.56,
+      "rsi_1d_7": 74.2,
       "source": "none"
     },
-    "regime_switches_14d": 4,
+    "regime_switches_14d": 5,
     "score_line": "\u0421\u0447\u0451\u0442 \u0441 21.04: \u0441\u0442\u0440\u0430\u0442\u0435\u0433\u0438\u044f \u221231.2% \u00b7 \u0434\u0435\u0440\u0436\u0430\u0442\u044c \u221237.9%",
     "prev_sent_target": 1.0,
     "prev_crisis": false,
@@ -159,15 +159,15 @@
     "risk_state_msg": "NORMAL"
   },
   "lp_policy": {
-    "lp_regime": "MEAN_REVERT",
-    "risk_lp": 0.41,
+    "lp_regime": "BREAKOUT",
+    "risk_lp": 0.3,
     "risk_quadrant": "Q2",
-    "fee_variance_ratio": 1.75,
-    "uncertainty_value": 1.0,
-    "trend_persistence": 0.388,
+    "fee_variance_ratio": 1.74,
+    "uncertainty_value": 0.77,
+    "trend_persistence": 0.416,
     "vol_structure": "RANGE_DOMINANT",
-    "max_exposure": 0.4,
-    "effective_exposure": 0.15,
+    "max_exposure": 0.2,
+    "effective_exposure": 0.08,
     "range_width": "wide",
     "rebalance": "cautious",
     "hedge_recommended": false,
@@ -177,33 +177,33 @@
       "Q2: Dir risk high, LP opportunity exists",
       "Structural break \u2192 conservative"
     ],
-    "confidence": 0.75
+    "confidence": 0.71
   },
   "asset_allocation": {
     "btc": {
       "action": "HOLD",
       "size_pct": 0.0,
-      "confidence": 0.1572,
+      "confidence": 0.1835,
       "stance": "RISK_NEUTRAL",
       "blocked_by": "CONFIDENCE",
       "reasoning": [
-        "Confidence 0.16 < 0.4",
+        "Confidence 0.18 < 0.4",
         "No action allowed below confidence gate"
       ]
     },
     "eth": {
       "action": "HOLD",
       "size_pct": 0.0,
-      "confidence": 0.1572,
+      "confidence": 0.1835,
       "stance": "RISK_NEUTRAL",
       "blocked_by": "CONFIDENCE",
       "reasoning": [
-        "Confidence 0.16 < 0.4",
+        "Confidence 0.18 < 0.4",
         "No action allowed below confidence gate"
       ]
     },
     "meta": {
-      "regime": "TRANSITION",
+      "regime": "BEAR",
       "tail_risk_active": false,
       "tail_polarity": null,
       "structural_break": true
@@ -212,15 +212,15 @@
   "cycle": {
     "phase": "EARLY_BEAR",
     "phase_confidence": 0.5,
-    "cycle_position": 28.0,
+    "cycle_position": 28.2,
     "bottom_proximity": 0.48,
     "top_proximity": 0.0,
     "bottom_top_signal": "NO_SIGNAL",
     "signal_strength": 0.0,
     "action": "SELL",
     "action_confidence": 0.5,
-    "rsi_d1": 57.96,
-    "vs_200ma_pct": -0.2786,
-    "vs_ath_pct": -0.4899
+    "rsi_d1": 57.51,
+    "vs_200ma_pct": -0.2796,
+    "vs_ath_pct": -0.4911
   }
 }
