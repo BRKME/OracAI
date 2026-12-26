@@ -1,12 +1,12 @@
 {
-  "last_run": "2026-12-25T08:22:54.179405+00:00",
+  "last_run": "2026-12-26T07:59:18.726967+00:00",
   "mode": "incremental",
   "sources": {
     "btc_ohlcv": "7 new rows",
     "eth_ohlcv": "7 new rows",
-    "funding_rate": "2106 new rows (proxy from BTC momentum)",
+    "funding_rate": "2107 new rows (proxy from BTC momentum)",
     "open_interest": "1 new rows (snapshot, accumulates daily)",
-    "fear_greed": "1275 total rows",
+    "fear_greed": "1276 total rows",
     "btc_dominance": "FAIL: Cannot compare tz-naive and tz-aware timestamps",
     "fred_macro": "2 new rows"
   }
