@@ -1,33 +1,33 @@
 {
-  "timestamp": "2026-12-28T16:12:28.336603+00:00",
+  "timestamp": "2026-12-28T16:39:24.001635+00:00",
   "summary": {
-    "timestamp": "2026-12-28T16:12:28.336603+00:00",
+    "timestamp": "2026-12-28T16:39:24.001635+00:00",
     "total_positions": 3,
     "positions_in_range": 3,
     "positions_out_of_range": 0,
-    "total_balance_usd": 8205.453146604254,
-    "total_uncollected_fees_usd": 46.28395846206909,
+    "total_balance_usd": 8195.436828070211,
+    "total_uncollected_fees_usd": 46.63011067647998,
     "by_chain": {
       "arbitrum": {
-        "balance_usd": 2773.4159510399995,
-        "fees_usd": 9.15814604,
+        "balance_usd": 2766.33575042,
+        "fees_usd": 9.30852962,
         "count": 1
       },
       "bsc": {
-        "balance_usd": 5432.037195564255,
-        "fees_usd": 37.12581242206909,
+        "balance_usd": 5429.10107765021,
+        "fees_usd": 37.321581056479985,
         "count": 2
       }
     },
     "by_wallet": {
       "MMA_1": {
-        "balance_usd": 5254.554534158954,
-        "fees_usd": 27.980764804319193,
+        "balance_usd": 5246.034085937484,
+        "fees_usd": 28.217181311866334,
         "count": 2
       },
       "MMA_3": {
-        "balance_usd": 2950.8986124453004,
-        "fees_usd": 18.303193657749894,
+        "balance_usd": 2949.4027421327264,
+        "fees_usd": 18.412929364613646,
         "count": 1
       }
     }
@@ -47,21 +47,21 @@
       "liquidity": 2525271696,
       "tick_lower": 61380,
       "tick_upper": 62390,
-      "current_tick": 61832,
+      "current_tick": 61813,
       "in_range": true,
-      "amount0": 0.03152886,
-      "amount1": 1243.824837,
-      "amount0_usd": 1529.5911140399999,
-      "amount1_usd": 1243.824837,
-      "balance_usd": 2773.4159510399995,
-      "uncollected_fees0": 9.636e-05,
-      "uncollected_fees1": 4.483337,
-      "uncollected_fees_usd": 9.15814604,
-      "price0_usd": 48514,
+      "amount0": 0.03261194,
+      "amount1": 1191.407332,
+      "amount0_usd": 1574.9284184199998,
+      "amount1_usd": 1191.407332,
+      "balance_usd": 2766.33575042,
+      "uncollected_fees0": 9.834e-05,
+      "uncollected_fees1": 4.559396,
+      "uncollected_fees_usd": 9.30852962,
+      "price0_usd": 48293,
       "price1_usd": 1.0,
-      "range_width_pct": 10.157477400762028,
-      "distance_to_lower_pct": 4.4191538563902215,
-      "distance_to_upper_pct": 5.7383235443718075
+      "range_width_pct": 10.176793986956364,
+      "distance_to_lower_pct": 4.237386712815591,
+      "distance_to_upper_pct": 5.9394072741407715
     },
     {
       "wallet": "0x17e6D71D30d260e30BB7721C63539694aB02b036",
@@ -77,21 +77,21 @@
       "liquidity": 1159451856721283029918,
       "tick_lower": 65580,
       "tick_upper": 67140,
-      "current_tick": 66711,
+      "current_tick": 66690,
       "in_range": true,
-      "amount0": 0.875908242037006,
-      "amount1": 1790.5462478497182,
-      "amount0_usd": 690.5923352692366,
-      "amount1_usd": 1790.5462478497182,
-      "balance_usd": 2481.1385831189546,
-      "uncollected_fees0": 0.01260615325636666,
-      "uncollected_fees1": 8.883549352402028,
-      "uncollected_fees_usd": 18.822618764319195,
-      "price0_usd": 788.43,
+      "amount0": 0.9172881174713114,
+      "amount1": 1757.9301802851824,
+      "amount0_usd": 721.7681552323014,
+      "amount1_usd": 1757.9301802851824,
+      "balance_usd": 2479.698335517484,
+      "uncollected_fees0": 0.012725352161090768,
+      "uncollected_fees1": 8.895708343912064,
+      "uncollected_fees_usd": 18.908651691866336,
+      "price0_usd": 786.85,
       "price1_usd": 1.0,
-      "range_width_pct": 15.076486795425529,
-      "distance_to_lower_pct": 10.693360054483026,
-      "distance_to_upper_pct": 4.383126740942502
+      "range_width_pct": 15.108179098378944,
+      "distance_to_lower_pct": 10.505628447822277,
+      "distance_to_upper_pct": 4.602550650556666
     },
     {
       "wallet": "0x3c2c34B9bB0b00145142FFeE68475E1AC01C92bA",
@@ -107,21 +107,21 @@
       "liquidity": 1201240503316709516346,
       "tick_lower": 65340,
       "tick_upper": 67140,
-      "current_tick": 66711,
+      "current_tick": 66686,
       "in_range": true,
-      "amount0": 0.9074774872491465,
-      "amount1": 2235.416137173456,
-      "amount0_usd": 715.4824752718445,
-      "amount1_usd": 2235.416137173456,
-      "balance_usd": 2950.8986124453004,
-      "uncollected_fees0": 0.012164194137675817,
-      "uncollected_fees1": 8.71257807378215,
-      "uncollected_fees_usd": 18.303193657749894,
-      "price0_usd": 788.43,
+      "amount0": 0.9596025850758536,
+      "amount1": 2194.3394480657907,
+      "amount0_usd": 755.0632940669354,
+      "amount1_usd": 2194.3394480657907,
+      "balance_usd": 2949.4027421327264,
+      "uncollected_fees0": 0.012311389207145279,
+      "uncollected_fees1": 8.725712766971382,
+      "uncollected_fees_usd": 18.412929364613646,
+      "price0_usd": 786.85,
       "price1_usd": 1.0,
-      "range_width_pct": 17.19422575599535,
-      "distance_to_lower_pct": 12.811099015052852,
-      "distance_to_upper_pct": 4.383126740942502
+      "range_width_pct": 17.237262942631084,
+      "distance_to_lower_pct": 12.592864995242733,
+      "distance_to_upper_pct": 4.6443979473883505
     }
   ]
 }
