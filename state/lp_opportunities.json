@@ -1,11 +1,11 @@
 {
-  "timestamp": "2026-12-30T07:37:09.678363+00:00",
+  "timestamp": "2026-12-30T08:34:33.412191+00:00",
   "summary": {
-    "timestamp": "2026-12-30T07:37:09.678363+00:00",
+    "timestamp": "2026-12-30T08:34:33.412191+00:00",
     "regime": "BEAR",
     "regime_penalty": 0.55,
     "lp_score": null,
-    "total_pools_scanned": 19051,
+    "total_pools_scanned": 19046,
     "pools_after_filter": 24,
     "chains_scanned": [
       "Arbitrum",
