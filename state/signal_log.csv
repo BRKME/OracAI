@@ -255,3 +255,4 @@ date,btc_price,target_pos,label,regime,confidence,source
 2026-12-30,47924.2890625,1.0,🟢 ПОКУПАТЬ,BEAR,0.2128,sent
 2026-12-31,51150.66015625,1.0,🟢 ПОКУПАТЬ,TRANSITION,0.1378,sent
 2027-01-01,49048.1484375,1.0,🟢 ПОКУПАТЬ,TRANSITION,0.1999,sent
+2027-01-02,46990.2109375,1.0,🟢 ПОКУПАТЬ,TRANSITION,0.2892,sent
